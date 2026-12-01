@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Faixa do dsh-tender-extract: à esquerda o nome e duas linhas de valor; à direita uma primeira execução real: uma linha de extrato com a origem vazia, seis regras executadas, um achado warn na linha 1, campo sourceRef, e TE-004 em skipped por falta de vocabulário de categorias.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Faixa do dsh-tender-extract: à esquerda o nome e duas linhas de valor; à direita uma primeira execução real: uma linha de extrato com a origem vazia, seis regras executadas, um achado warn na linha 1, campo sourceRef, e TE-004 em skipped por falta de vocabulário de categorias.">
 </picture>
 
 # dsh-tender-extract
@@ -43,8 +43,8 @@ dsh plugin --profile <name> add dsh-tender-extract
 Para quem: agentes de licitação e licitantes; não é preciso saber usar a linha de comandos. O que entrega: o material de origem sobre o qual a verificação trabalha (uma tabela, um registo ou um documento); o original nunca é alterado, e o Excel pode ser convertido antes para JSON/YAML — no chat, se a plataforma o permitir. O que não faz: não emite veredicto de conformidade, não determina responsabilidades e não substitui o revisor; apenas enumera diferenças.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-tender-extract: o canal de material (tabela de extratos JSON/YAML, aliases de colunas resolvidos em campos) e o canal de regras (rules/tender-extract.yaml, validação de seis chaves na carga) convergem em runCheck; a matriz de sete linhas regra × campo indica campo, tipo de verificação, tipo de fundamento e limite de gravidade, além desta execução (1 diferença, 1 não executada); as saídas são issues e skipped, sem veredicto.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-tender-extract: o canal de material (tabela de extratos JSON/YAML, aliases de colunas resolvidos em campos) e o canal de regras (rules/tender-extract.yaml, validação de seis chaves na carga) convergem em runCheck; a matriz de sete linhas regra × campo indica campo, tipo de verificação, tipo de fundamento e limite de gravidade, além desta execução (1 diferença, 1 não executada); as saídas são issues e skipped, sem veredicto.">
 </picture>
 
 ## Instalação em três passos
@@ -86,9 +86,9 @@ Para quem: agentes de licitação e licitantes; não é preciso saber usar a lin
 
    As amostras estão em `samples/quickstart/input/` e a saída esperada em `samples/quickstart/expected/result.json`; um checkout do código-fonte precisa de `pnpm run build` antes. Captura real da primeira execução:
 
-   ![Saída de terminal da primeira execução do dsh-tender-extract: 1 aviso e 1 skipped](docs/assets/quickstart.png)
+   ![Saída de terminal da primeira execução do dsh-tender-extract: 1 aviso e 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/quickstart.png)
 
-![Saída de terminal da primeira execução do dsh-tender-extract: 1 aviso e 1 skipped](docs/assets/dsh-tender-extract-demo.gif)
+![Saída de terminal da primeira execução do dsh-tender-extract: 1 aviso e 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

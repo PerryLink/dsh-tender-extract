@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="dsh-tender-extract बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक वास्तविक पहला रन — एक उद्धरण पंक्ति जिसका स्रोत खाली है, छह नियम चले, पंक्ति 1 फ़ील्ड sourceRef पर warn मिला, और श्रेणी-शब्दावली सेट न होने से TE-004 skipped में दर्ज हुआ।">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="dsh-tender-extract बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक वास्तविक पहला रन — एक उद्धरण पंक्ति जिसका स्रोत खाली है, छह नियम चले, पंक्ति 1 फ़ील्ड sourceRef पर warn मिला, और श्रेणी-शब्दावली सेट न होने से TE-004 skipped में दर्ज हुआ।">
 </picture>
 
 # dsh-tender-extract
@@ -43,8 +43,8 @@ dsh plugin --profile <name> add dsh-tender-extract
 किसके लिए: टेंडर एजेंट और बोली लगाने वाले; कमांड लाइन जानना ज़रूरी नहीं। आप क्या देते हैं: वह मूल सामग्री जिस पर जाँच चलती है (तालिका, रजिस्टर या दस्तावेज़); मूल फ़ाइल कभी नहीं बदली जाती, और Excel को पहले JSON/YAML में बदला जा सकता है — चैट में भी, अगर प्लेटफ़ॉर्म सुविधा दे। यह क्या नहीं करता: अनुपालन का निर्णय नहीं, दायित्व का निर्धारण नहीं, समीक्षक का विकल्प नहीं; केवल अंतर।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="dsh-tender-extract संरचना: सामग्री चैनल (JSON/YAML उद्धरण तालिका, कॉलम उपनाम फ़ील्ड में) और नियम चैनल (rules/tender-extract.yaml, लोड पर छह कुंजियों की जाँच) runCheck में मिलते हैं; सात पंक्तियों का नियम × फ़ील्ड मैट्रिक्स हर नियम का फ़ील्ड, जाँच प्रकार, आधार प्रकार और गंभीरता की सीमा दिखाता है, साथ में यह रन (1 अंतर, 1 नहीं चला); निकास issues और skipped हैं, कोई निर्णय नहीं।">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="dsh-tender-extract संरचना: सामग्री चैनल (JSON/YAML उद्धरण तालिका, कॉलम उपनाम फ़ील्ड में) और नियम चैनल (rules/tender-extract.yaml, लोड पर छह कुंजियों की जाँच) runCheck में मिलते हैं; सात पंक्तियों का नियम × फ़ील्ड मैट्रिक्स हर नियम का फ़ील्ड, जाँच प्रकार, आधार प्रकार और गंभीरता की सीमा दिखाता है, साथ में यह रन (1 अंतर, 1 नहीं चला); निकास issues और skipped हैं, कोई निर्णय नहीं।">
 </picture>
 
 ## तीन चरणों में शुरुआत
@@ -86,9 +86,9 @@ dsh plugin --profile <name> add dsh-tender-extract
 
    नमूने `samples/quickstart/input/` में और अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में हैं; सोर्स चेकआउट के लिए पहले `pnpm run build` चाहिए। पहली बार चलाने का असली कैप्चर:
 
-   ![dsh-tender-extract की पहली बार चलाने की टर्मिनल आउटपुट: 1 चेतावनी, 1 skipped](docs/assets/quickstart.png)
+   ![dsh-tender-extract की पहली बार चलाने की टर्मिनल आउटपुट: 1 चेतावनी, 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/quickstart.png)
 
-![dsh-tender-extract की पहली बार चलाने की टर्मिनल आउटपुट: 1 चेतावनी, 1 skipped](docs/assets/dsh-tender-extract-demo.gif)
+![dsh-tender-extract की पहली बार चलाने की टर्मिनल आउटपुट: 1 चेतावनी, 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

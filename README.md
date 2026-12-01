@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-tender-extract-hero-zh-light.webp" width="100%" alt="dsh-tender-extract 横幅：左侧是插件名与两句价值说明；右侧是一次真实首跑——摘录表第 1 行的出处为空，七条规则中六条执行，命中第 1 行 sourceRef 的 warn 差异，TE-004 因未配置类别取值进入 skipped。">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-zh-light.webp" width="100%" alt="dsh-tender-extract 横幅：左侧是插件名与两句价值说明；右侧是一次真实首跑——摘录表第 1 行的出处为空，七条规则中六条执行，命中第 1 行 sourceRef 的 warn 差异，TE-004 因未配置类别取值进入 skipped。">
 </picture>
 
 # dsh-tender-extract
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-tender-extract
 给谁用：招标代理、投标专员；不用懂命令行。你交什么：这项核对用到的原始材料（表格、清单或文书），原件不会被修改；Excel 可先转成 JSON/YAML，对话里也能代转。它不做什么：不判合规、不认定责任、不替代审核人，只列材料内部能逐条指认的差异。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="dsh-tender-extract 结构图：材料通道（JSON/YAML 摘录表，列名别名映射为字段）与规则通道（rules/tender-extract.yaml，加载期校验六个键）汇入 runCheck；七行「规则 × 字段」矩阵逐条给出读哪一栏、判定类型、依据类型与其封顶严重级，本次 1 条差异、1 条未执行；出口为 issues 与 skipped，不出定性结论。">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="dsh-tender-extract 结构图：材料通道（JSON/YAML 摘录表，列名别名映射为字段）与规则通道（rules/tender-extract.yaml，加载期校验六个键）汇入 runCheck；七行「规则 × 字段」矩阵逐条给出读哪一栏、判定类型、依据类型与其封顶严重级，本次 1 条差异、1 条未执行；出口为 issues 与 skipped，不出定性结论。">
 </picture>
 
 ## 三步上手
@@ -88,9 +88,9 @@ dsh plugin --profile <name> add dsh-tender-extract
 
    样例在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`；源码仓库需先 `pnpm run build`。真实首跑截图：
 
-   ![dsh-tender-extract 首跑终端输出：1 条 warn、1 条 skipped](docs/assets/quickstart.png)
+   ![dsh-tender-extract 首跑终端输出：1 条 warn、1 条 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/quickstart.png)
 
-![dsh-tender-extract 首跑终端输出：1 条 warn、1 条 skipped](docs/assets/dsh-tender-extract-demo.gif)
+![dsh-tender-extract 首跑终端输出：1 条 warn、1 条 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 

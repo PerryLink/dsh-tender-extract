@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Pancarta de dsh-tender-extract: a la izquierda el nombre y dos líneas de valor; a la derecha una primera ejecución real: una fila de extracto con la procedencia vacía, seis reglas ejecutadas, un hallazgo warn en la fila 1, campo sourceRef, y TE-004 en skipped por no tener vocabulario de categorías.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Pancarta de dsh-tender-extract: a la izquierda el nombre y dos líneas de valor; a la derecha una primera ejecución real: una fila de extracto con la procedencia vacía, seis reglas ejecutadas, un hallazgo warn en la fila 1, campo sourceRef, y TE-004 en skipped por no tener vocabulario de categorías.">
 </picture>
 
 # dsh-tender-extract
@@ -43,8 +43,8 @@ dsh plugin --profile <name> add dsh-tender-extract
 Para quién: agentes de licitación y licitadores; no hace falta saber usar la línea de comandos. Qué aporta: el material de origen sobre el que trabaja la comprobación (una tabla, un registro o un documento); el original nunca se modifica, y Excel puede convertirse antes a JSON/YAML —en el chat si la plataforma lo permite—. Qué no hace: no dictamina cumplimiento, no determina responsabilidades y no sustituye al revisor; solo enumera diferencias.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="Estructura de dsh-tender-extract: el canal de material (tabla de extractos JSON/YAML, alias de columnas resueltos a campos) y el canal de reglas (rules/tender-extract.yaml, validación de seis claves al cargar) confluyen en runCheck; la matriz de siete filas regla × campo indica campo, tipo de comprobación, tipo de fundamento y tope de gravedad, más esta ejecución (1 diferencia, 1 no ejecutada); las salidas son issues y skipped, sin veredicto.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="Estructura de dsh-tender-extract: el canal de material (tabla de extractos JSON/YAML, alias de columnas resueltos a campos) y el canal de reglas (rules/tender-extract.yaml, validación de seis claves al cargar) confluyen en runCheck; la matriz de siete filas regla × campo indica campo, tipo de comprobación, tipo de fundamento y tope de gravedad, más esta ejecución (1 diferencia, 1 no ejecutada); las salidas son issues y skipped, sin veredicto.">
 </picture>
 
 ## Instalación en tres pasos
@@ -86,9 +86,9 @@ Para quién: agentes de licitación y licitadores; no hace falta saber usar la l
 
    Los ejemplos están en `samples/quickstart/input/` y la salida esperada en `samples/quickstart/expected/result.json`; un checkout del código fuente necesita `pnpm run build` antes. Captura real de la primera ejecución:
 
-   ![Salida de terminal de la primera ejecución de dsh-tender-extract: 1 aviso y 1 skipped](docs/assets/quickstart.png)
+   ![Salida de terminal de la primera ejecución de dsh-tender-extract: 1 aviso y 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/quickstart.png)
 
-![Salida de terminal de la primera ejecución de dsh-tender-extract: 1 aviso y 1 skipped](docs/assets/dsh-tender-extract-demo.gif)
+![Salida de terminal de la primera ejecución de dsh-tender-extract: 1 aviso y 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

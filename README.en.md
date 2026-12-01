@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="dsh-tender-extract banner: the plugin name and two value lines on the left; on the right one real first run — one extract row with an empty sourceRef, six rules ran, a warn finding at row 1 field sourceRef, and TE-004 reported in skipped because the category vocabulary is unset.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="dsh-tender-extract banner: the plugin name and two value lines on the left; on the right one real first run — one extract row with an empty sourceRef, six rules ran, a warn finding at row 1 field sourceRef, and TE-004 reported in skipped because the category vocabulary is unset.">
 </picture>
 
 # dsh-tender-extract
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-tender-extract
 Who it is for: tender agents and bidders; no command line required. What you give it: the source material the check works on (a table, register or document); the original is never modified, and Excel can be converted to JSON/YAML first — in chat if the platform supports it. What it does not do: no compliance verdict, no liability finding, no replacement for the reviewer; differences only.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-extract-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="dsh-tender-extract structure: the material channel (JSON/YAML extract table, column aliases resolved to canonical fields) and the rule channel (rules/tender-extract.yaml, load guard on six keys) meet in runCheck; the seven-row rule × field matrix gives each rule's field, check kind, evidence kind and severity cap, plus this run (1 difference, 1 not run); the exits are issues and skipped, never a verdict.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-flow-v5-light.svg" width="100%" alt="dsh-tender-extract structure: the material channel (JSON/YAML extract table, column aliases resolved to canonical fields) and the rule channel (rules/tender-extract.yaml, load guard on six keys) meet in runCheck; the seven-row rule × field matrix gives each rule's field, check kind, evidence kind and severity cap, plus this run (1 difference, 1 not run); the exits are issues and skipped, never a verdict.">
 </picture>
 
 ## Three-step setup
@@ -88,9 +88,9 @@ Who it is for: tender agents and bidders; no command line required. What you giv
 
    Samples live in `samples/quickstart/input/` and the expected output in `samples/quickstart/expected/result.json`; a source checkout needs `pnpm run build` first. Real first-run capture:
 
-   ![dsh-tender-extract first-run terminal output: 1 warning, 1 skipped](docs/assets/quickstart.png)
+   ![dsh-tender-extract first-run terminal output: 1 warning, 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/quickstart.png)
 
-![dsh-tender-extract first-run terminal output: 1 warning, 1 skipped](docs/assets/dsh-tender-extract-demo.gif)
+![dsh-tender-extract first-run terminal output: 1 warning, 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

@@ -7,13 +7,13 @@
 
 # dsh-tender-extract
 
-当前版本 `0.2.15`。
+当前版本 `0.2.16`。
 
 **读一份招标条款摘录表，逐条告诉你哪一行、哪一栏、差什么——只列差异，不下结论。**
 
 给招标代理与投标专员用的 DSH 检查器：七条规则核对出处、原文、提炼要求、类别、序号与模板占位符，每条发现都带行号、字段与修改提示，原件不动。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.1`（2026-11-22）。
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

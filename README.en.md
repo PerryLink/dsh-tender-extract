@@ -7,13 +7,13 @@
 
 # dsh-tender-extract
 
-Current version `0.2.16`.
+Current version `0.2.17`.
 
 **Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict.**
 
 A DSH checker for tender agents and bidders: seven rules cover source, raw text, distilled requirement, category, sequence and template placeholders, and every finding names the row, the field and the fix.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

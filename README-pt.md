@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Faixa do dsh-tender-extract: à esquerda o nome e duas linhas de valor; à direita uma primeira execução real: uma linha de extrato com a origem vazia, seis regras executadas, um achado warn na linha 1, campo sourceRef, e TE-004 em skipped por falta de vocabulário de categorias.">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Faixa do dsh-tender-extract: à esquerda o nome e duas linhas de valor; à direita uma primeira mockup ilustrativo (saída real renderizada): uma linha de extrato com a origem vazia, seis regras executadas, um achado warn na linha 1, campo sourceRef, e TE-004 em skipped por falta de vocabulário de categorias.">
 </picture>
 
 # dsh-tender-extract
@@ -90,7 +90,7 @@ Para quem: agentes de licitação e licitantes; não é preciso saber usar a lin
 
 ![Saída de terminal da primeira execução do dsh-tender-extract: 1 aviso e 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 **Desinstalar**: `dsh plugin --profile web remove dsh-tender-extract` (ou remova a linha do patch do perfil).
 

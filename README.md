@@ -7,7 +7,7 @@
 
 # dsh-tender-extract
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **读一份招标条款摘录表，逐条告诉你哪一行、哪一栏、差什么——只列差异，不下结论。**
 
@@ -92,7 +92,7 @@ dsh plugin --profile <name> add dsh-tender-extract
 
 ![dsh-tender-extract 首跑终端输出：1 条 warn、1 条 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 **卸载**：`dsh plugin --profile web remove dsh-tender-extract`（或从 profile patch 删掉该行）。
 

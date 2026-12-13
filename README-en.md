@@ -7,7 +7,7 @@
 
 # dsh-tender-extract
 
-Current version `0.2.19`.
+Current version `0.2.20`.
 
 **Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict.**
 
@@ -92,7 +92,7 @@ Who it is for: tender agents and bidders; no command line required. What you giv
 
 ![dsh-tender-extract first-run terminal output: 1 warning, 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 **Uninstall**: `dsh plugin --profile web remove dsh-tender-extract` (or remove the row from the profile patch).
 

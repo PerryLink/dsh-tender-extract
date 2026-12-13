@@ -90,7 +90,7 @@ dsh plugin --profile <name> add dsh-tender-extract
 
 ![dsh-tender-extract की पहली बार चलाने की टर्मिनल आउटपुट: 1 चेतावनी, 1 skipped](https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 **अनइंस्टॉल**: `dsh plugin --profile web remove dsh-tender-extract` (या प्रोफ़ाइल पैच से वह पंक्ति हटा दें)।
 

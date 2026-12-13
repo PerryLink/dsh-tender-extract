@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="Pancarta de dsh-tender-extract: a la izquierda el nombre y dos líneas de valor; a la derecha una primera mockup ilustrativo (salida real renderizada): una fila de extracto con la procedencia vacía, seis reglas ejecutadas, un hallazgo warn en la fila 1, campo sourceRef, y TE-004 en skipped por no tener vocabulario de categorías.">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-tender-extract: la llamada tender_extract expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y la salida real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>tender_extract</code> — el material de la tabla de extractos de <code>samples/quickstart/input/TE-001-unsafe.json</code> como entrada y el informe Markdown real de la herramienta como salida (totales: 0 errores · 1 aviso · 0 info; <code>TE-001</code> fila 1 con <code>sourceRef</code> vacío; <code>TE-004</code> figura como no ejecutada porque el paquete de reglas no configura los valores de categoría). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-tender-extract
 
-Versión actual `0.2.21`.
+Versión actual `0.2.22`.
 
 **Lea una tabla de extractos de cláusulas del pliego y obtenga, fila por fila, qué falla y dónde — solo diferencias, sin veredicto.**
 
@@ -326,6 +325,8 @@ node ../scripts/sync-shared.mjs dsh-tender-extract
 | `samples/quickstart/` | la muestra de un minuto y su salida esperada |
 | `docs/assets/` | imágenes del README |
 | `scripts/` | verificadores, comprobación de citas y generador de imágenes |
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-tender-extract-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 Las imágenes del README las genera programáticamente [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow para el hero WebP claro y oscuro, SVG estructural escrito a mano en claro y oscuro) y se puede volver a ejecutar: `python scripts/gen-readme-assets.py`.
 

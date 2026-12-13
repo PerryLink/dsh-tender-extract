@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-zh-light.webp" width="100%" alt="dsh-tender-extract 横幅：左侧是插件名与两句价值说明；右侧是一次真实首跑——摘录表第 1 行的出处为空，七条规则中六条执行，命中第 1 行 sourceRef 的 warn 差异，TE-004 因未配置类别取值进入 skipped。">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-tool-card-2026-12-13.png" width="100%" alt="dsh-tender-extract 真实工具结果卡片：DeepSeek Harness Web UI 中 tender_extract 工具调用展开后的输入参数与真实输出">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>tender_extract</code> 工具结果的真实渲染——输入是 <code>samples/quickstart/input/TE-001-unsafe.json</code> 的摘录表材料，输出是工具真实返回的 Markdown 核对报告（统计：错误 0 · 提示 1 · 参考 0；<code>TE-001</code> 第 1 行 <code>sourceRef</code> 为空；<code>TE-004</code> 因规则库未配置类别取值列入未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-tender-extract
 
-当前版本 `0.2.21`。
+当前版本 `0.2.22`。
 
 **读一份招标条款摘录表，逐条告诉你哪一行、哪一栏、差什么——只列差异，不下结论。**
 
@@ -319,6 +318,8 @@ node ../scripts/sync-shared.mjs dsh-tender-extract
 | `samples/quickstart/` | 一分钟试跑样例与期望输出 |
 | `docs/assets/` | README 配图 |
 | `scripts/` | 校验门、条款引用检查与配图脚本 |
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-tender-extract-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow 生成深浅双版 hero WebP，手写深浅双版结构 SVG），可重复执行：`python scripts/gen-readme-assets.py`。
 

@@ -12,5 +12,36 @@
     "alt": "Animated dsh-tender-extract terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-tender-extract-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-tender-extract real tool-result card: the tender_extract call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the tender_extract tool result from a fixture session built with the plugin's real output on samples/quickstart/input/TE-001-unsafe.json (0 errors, 1 warning: TE-001 row 1 has an empty sourceRef; TE-004 skipped because the rule pack does not configure the category values). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T14:44:55.771Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-vv/toolview-tender-extract-20261213/session.v4.jsonl",
+    "session_id": "toolview-tender-extract-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-vv/scripts/capture-real-v4.mjs <token-url-file> toolview-tender-extract-20261213 tender_extract docs/assets/dsh-tender-extract-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"tender_extract\"]",
+      "card_state_ok": "[data-tool=\"tender_extract\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity]",
+      "expand_card": "[data-tool=\"tender_extract\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 real tool call; the capture targets its single [data-tool=\"tender_extract\"] card",
+      "card data-state == \"ok\"; the turn activity group \"tools\" (\"已调用工具\") is expanded",
+      "card innerText contains \"tender_extract\" and the sample material (tenderNo \"ZB-2026-018\", project \"某某工程施工招标\")",
+      "output section is the tool's real render() text, starting with \"# dsh-tender-extract 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"### warn（1 条）\" and \"`TE-001` [第1行 · 字段 sourceRef]\"",
+      "output contains the 未执行的检查 section naming TE-004 and its reason (rule pack does not configure the category values)",
+      "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+    ],
+    "image_sha256": "5290f8ee8f33914acf0d7e989b272d6e54c35a103356df8cea545822b94d874e",
+    "image_bytes": 126257
   }
 ]

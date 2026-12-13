@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="dsh-tender-extract बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक वास्तविक पहला रन — एक उद्धरण पंक्ति जिसका स्रोत खाली है, छह नियम चले, पंक्ति 1 फ़ील्ड sourceRef पर warn मिला, और श्रेणी-शब्दावली सेट न होने से TE-004 skipped में दर्ज हुआ।">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-tool-card-2026-12-13.png" width="100%" alt="dsh-tender-extract का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में tender_extract कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल का वास्तविक आउटपुट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>tender_extract</code> टूल-परिणाम का Web UI रेंडर — इनपुट में <code>samples/quickstart/input/TE-001-unsafe.json</code> की एक्सट्रैक्ट-तालिका सामग्री और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 सूचना; <code>TE-001</code> पंक्ति 1 का <code>sourceRef</code> खाली; <code>TE-004</code> कारण सहित "नहीं चला" में)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-tender-extract
 
-वर्तमान संस्करण `0.2.21`।
+वर्तमान संस्करण `0.2.22`।
 
 **टेंडर की खंड-उद्धरण तालिका पढ़िए और पंक्ति-दर-पंक्ति जानिए कि कहाँ क्या गड़बड़ है — केवल अंतर, कोई निर्णय नहीं।**
 
@@ -326,6 +325,8 @@ node ../scripts/sync-shared.mjs dsh-tender-extract
 | `samples/quickstart/` | एक मिनट का नमूना और अपेक्षित आउटपुट |
 | `docs/assets/` | README चित्र |
 | `scripts/` | जाँच द्वार, उद्धरण जाँच और चित्र जनरेटर |
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-tender-extract-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 README के चित्र [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से क्रमादेशित रूप से बनते हैं (Python + Pillow से हल्का/गहरा hero WebP, हस्तलिखित हल्का/गहरा संरचना SVG) और दोबारा चलाए जा सकते हैं: `python scripts/gen-readme-assets.py`.
 

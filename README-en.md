@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-hero-en-light.webp" width="100%" alt="dsh-tender-extract banner: the plugin name and two value lines on the left; on the right one real first run — one extract row with an empty sourceRef, six rules ran, a warn finding at row 1 field sourceRef, and TE-004 reported in skipped because the category vocabulary is unset.">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-extract/main/docs/assets/dsh-tender-extract-tool-card-2026-12-13.png" width="100%" alt="dsh-tender-extract real tool-result card: the tender_extract call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>tender_extract</code> tool result — the extract-table material of <code>samples/quickstart/input/TE-001-unsafe.json</code> as input and the tool's genuine Markdown check report as output (totals: 0 errors · 1 warning · 0 info; <code>TE-001</code> row 1 has an empty <code>sourceRef</code>; <code>TE-004</code> is listed as not run because the rule pack does not configure the category values). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-tender-extract
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict.**
 
@@ -333,6 +332,8 @@ node ../scripts/sync-shared.mjs dsh-tender-extract
 | `samples/quickstart/` | the one-minute sample and its expected output |
 | `docs/assets/` | README images |
 | `scripts/` | gates, citation check and the asset generator |
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-tender-extract-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow for the light/dark hero WebP, hand-written light/dark structure SVG) and are safe to re-run: `python scripts/gen-readme-assets.py`.
 

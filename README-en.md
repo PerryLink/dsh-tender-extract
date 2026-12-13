@@ -7,7 +7,7 @@
 
 # dsh-tender-extract
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict.**
 
@@ -82,8 +82,11 @@ Who it is for: tender agents and bidders; no command line required. What you giv
    ```
 
    ```
+   $ node samples/quickstart/run.mjs --check
    tender_extract: 1 issue(s) — error 0, warn 1, info 0
    skipped: 1
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    Samples live in `samples/quickstart/input/` and the expected output in `samples/quickstart/expected/result.json`; a source checkout needs `pnpm run build` first. Real first-run capture:

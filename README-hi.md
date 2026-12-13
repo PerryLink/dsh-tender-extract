@@ -7,6 +7,8 @@
 
 # dsh-tender-extract
 
+वर्तमान संस्करण `0.2.21`।
+
 **टेंडर की खंड-उद्धरण तालिका पढ़िए और पंक्ति-दर-पंक्ति जानिए कि कहाँ क्या गड़बड़ है — केवल अंतर, कोई निर्णय नहीं।**
 
 टेंडर एजेंट और बोली लगाने वालों के लिए DSH जाँच: सात नियम स्रोत, मूल पाठ, निकाली गई अपेक्षा, श्रेणी, क्रमांक और टेम्पलेट प्लेसहोल्डर की जाँच करते हैं, और हर निष्कर्ष पंक्ति, फ़ील्ड और सुधार बताता है।
@@ -80,8 +82,11 @@ dsh plugin --profile <name> add dsh-tender-extract
    ```
 
    ```
+   $ node samples/quickstart/run.mjs --check
    tender_extract: 1 issue(s) — error 0, warn 1, info 0
    skipped: 1
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    नमूने `samples/quickstart/input/` में और अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में हैं; सोर्स चेकआउट के लिए पहले `pnpm run build` चाहिए। पहली बार चलाने का असली कैप्चर:

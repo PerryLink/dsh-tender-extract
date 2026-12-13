@@ -7,6 +7,8 @@
 
 # dsh-tender-extract
 
+Versión actual `0.2.21`.
+
 **Lea una tabla de extractos de cláusulas del pliego y obtenga, fila por fila, qué falla y dónde — solo diferencias, sin veredicto.**
 
 Un verificador DSH para agentes de licitación y licitadores: siete reglas cubren procedencia, texto original, exigencia destilada, categoría, secuencia y marcadores de plantilla, y cada hallazgo indica la fila, el campo y la corrección.
@@ -80,8 +82,11 @@ Para quién: agentes de licitación y licitadores; no hace falta saber usar la l
    ```
 
    ```
+   $ node samples/quickstart/run.mjs --check
    tender_extract: 1 issue(s) — error 0, warn 1, info 0
    skipped: 1
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    Los ejemplos están en `samples/quickstart/input/` y la salida esperada en `samples/quickstart/expected/result.json`; un checkout del código fuente necesita `pnpm run build` antes. Captura real de la primera ejecución:

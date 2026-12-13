@@ -7,7 +7,7 @@
 
 # dsh-tender-extract
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **读一份招标条款摘录表，逐条告诉你哪一行、哪一栏、差什么——只列差异，不下结论。**
 
@@ -82,8 +82,11 @@ dsh plugin --profile <name> add dsh-tender-extract
    ```
 
    ```
+   $ node samples/quickstart/run.mjs --check
    tender_extract: 1 issue(s) — error 0, warn 1, info 0
    skipped: 1
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    样例在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`；源码仓库需先 `pnpm run build`。真实首跑截图：

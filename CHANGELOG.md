@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.2.21] - 2026-12-13
+
+### Fixed
+
+- **`samples/quickstart/run.mjs --check` now performs the golden comparison the five READMEs promise.** The flag used to be accepted and silently ignored, so the documented command exited 0 without asserting anything. It now diffs against `samples/quickstart/expected/result.json`, prints `golden samples/quickstart/expected/result.json matches` / `quickstart ok`, and exits 1 on divergence; `tests/quickstart.test.ts` pins both `--json` equality and the `--check` exit code.
+
+### Changed
+
+- Docs: the Spanish, Portuguese and Hindi READMEs now state the current version like the Chinese and English ones, and the README sync gate covers all five languages instead of two. No API change.
+
 ## [0.2.20] - 2026-12-13
 
 ### Changed

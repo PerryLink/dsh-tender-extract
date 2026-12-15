@@ -6,7 +6,7 @@
 
 # dsh-tender-extract
 
-Versão atual `0.2.22`.
+Versão atual `0.2.23`.
 
 **Leia uma tabela de extratos de cláusulas do caderno de encargos e receba, linha a linha, o que está errado e onde — apenas diferenças, sem veredicto.**
 

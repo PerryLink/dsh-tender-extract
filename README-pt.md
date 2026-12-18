@@ -6,13 +6,13 @@
 
 # dsh-tender-extract
 
-Versão atual `0.2.23`.
+Versão atual `0.2.24`.
 
 **Leia uma tabela de extratos de cláusulas do caderno de encargos e receba, linha a linha, o que está errado e onde — apenas diferenças, sem veredicto.**
 
 Um verificador DSH para agentes de licitação e licitantes: sete regras cobrem origem, texto original, exigência destilada, categoria, sequência e marcadores de modelo, e cada achado indica a linha, o campo e a correção.
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalação](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 

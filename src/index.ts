@@ -13,6 +13,12 @@ import { loadRulesetFile } from './shared/memo.ts'
 export const name = 'dsh-tender-extract'
 export const inject = ['tools']
 export { Config }
+export { extractTenderEssentialsV2 } from './v2-domain-ops.ts'
+export type {
+  TenderExtractInput,
+  TenderExtractSummary,
+  TenderRuleSnapshot,
+} from './v2-domain-ops.ts'
 
 /** Tool id exposed to the model, and the row id in `cordis.patch.yml`. */
 export const TOOL_NAME = 'tender_extract'

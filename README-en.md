@@ -6,7 +6,7 @@
 
 # dsh-tender-extract
 
-Current version `0.2.25`.
+Current version `0.2.26`.
 
 **Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict.**
 

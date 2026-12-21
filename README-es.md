@@ -6,7 +6,7 @@
 
 # dsh-tender-extract
 
-Versión actual `0.2.25`.
+Versión actual `0.2.26`.
 
 **Lea una tabla de extractos de cláusulas del pliego y obtenga, fila por fila, qué falla y dónde — solo diferencias, sin veredicto.**
 

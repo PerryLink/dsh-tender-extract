@@ -1,6 +1,6 @@
 {
   "name": "dsh-tender-extract",
-  "version": "0.2.26",
+  "version": "0.2.27",
   "description": "核对招标文件条款摘录表的出处、原文、提炼要求字面关联、类别、序号唯一性与模板占位符，输出可定位的结构化差异清单。",
   "type": "module",
   "main": "lib/index.mjs",

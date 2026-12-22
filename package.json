@@ -1,7 +1,7 @@
 {
   "name": "dsh-tender-extract",
   "version": "0.2.26",
-  "description": "招标文件条款摘录核对（按出处与原文逐字核对摘录完整性，仅提示差异，不作出定性结论）",
+  "description": "核对招标文件条款摘录表的出处、原文、提炼要求字面关联、类别、序号唯一性与模板占位符，输出可定位的结构化差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,8 +26,8 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
-    "docs/assets/quickstart.png",
-    "docs/assets/dsh-tender-extract-tool-card-2026-12-13.png",
+    "docs/*.md",
+    "docs/assets/*",
     "samples",
     "TROUBLESHOOTING.md"
   ],
@@ -67,7 +67,8 @@
     "dsh-plugin",
     "cordis",
     "tender",
-    "extract"
+    "extract",
+    "procurement"
   ],
   "author": {
     "name": "PerryLink"

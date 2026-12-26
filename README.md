@@ -28,17 +28,26 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-tender-extract
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/TE-001-unsafe.json`，零准备直接可测)*
+
+
 2. 在仓库根目录运行自带的最小样例脚本：
 
 ```bash
 node samples/quickstart/run.mjs --check
 ```
 
-2. 默认样例读取 `samples/quickstart/input/TE-001-unsafe.json`，预期输出：
+3. 默认样例读取 `samples/quickstart/input/TE-001-unsafe.json`，预期输出：
 
 ```text
 tender_extract: 1 issue(s) — error 0, warn 1, info 0 (skipped: 1)
 ```
+
+**首跑对话示例**：*「用 `tender_extract` 核验 `samples/quickstart/input/TE-001-unsafe.json`，检查招标条款摘录的出处、原文留存与提炼词面关联。」*
 
 ![快速上手运行效果](docs/assets/quickstart.png)
 

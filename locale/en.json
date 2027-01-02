@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Tender clause extract check",
-    "description": "Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict."
+    "description": "Read a tender clause-extract table and get, row by row, what is off and where — differences only, no verdict.",
+    "detail": "docs/MARKET-en.md"
   }
 }
